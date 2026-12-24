@@ -165,3 +165,4 @@ footer{padding:10px 0;font-size:12px}.adm{margin-top:4px;padding:3px 10px}
 .cimg{width:110px;height:80px;object-fit:contain;flex:none;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
 .big{position:fixed;inset:0;z-index:50;width:100%;height:100%;object-fit:contain;padding:16px;background:rgba(0,0,0,.9);cursor:zoom-out}
 @media(max-width:899px){.cimg{width:84px;height:64px}}
+.photo{aspect-ratio:1;object-fit:cover;border-radius:50%}
